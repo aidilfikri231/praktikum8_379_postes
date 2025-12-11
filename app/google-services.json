@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "798770082028",
+    "firebase_url": "https://postes379-ca8f5-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "postes379-ca8f5",
+    "storage_bucket": "postes379-ca8f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798770082028:android:8064b28dad0710c25a75c9",
+        "android_client_info": {
+          "package_name": "com.prak8pmob.postes_379"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZcD8iexDdaZS1Hl6hqvXd8fiAMIzcr_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
